@@ -1,0 +1,11 @@
+# InsightFlow artwork
+
+Generated with the built-in ImageGen tool. The final prompts follow.
+
+## frontend/public/horizon.png
+
+Use case: stylized-concept. Wide panoramic 2.4:1 full bleed fine-art cinematic photograph for a premium space-themed analytics landing page background. Majestic enormous dark purple exoplanet seen up close over a jagged alien mountain range at night. Globe takes up most of RIGHT half, with a razor sharp brilliant lavender-white crescent rim along its UPPER LEFT arc and detailed swirling violet indigo atmosphere and extremely subtle topographic texture shading to near black on its right. Top of globe inside frame, centered around 77 percent across and 57 percent down, disappears behind mountains. A tiny companion moon beside it and fine scattered stars. Along lower quarter of frame, layers of exquisitely detailed, rugged obsidian mountains and distant pale purple misty peaks, descending into a radiant lilac alpine valley on the right center; delicate silver-lavender meandering river of luminous mist through the valley. Cinematic atmospheric perspective. LEFT 47 percent is almost entirely clean very dark midnight ink sky with faint pinpoint stars, negative space for web typography to be added later. Black foreground bottom edge. Restrained rich violet and icy lavender color grading, an ethereal realistic shot, intricate details, soft photographic bloom. NO text, no logos, no UI, no graphics, no people, no buildings, no borders.
+
+## frontend/public/explorer.png
+
+Use case: stylized-concept. Portrait 2:3 editorial cinematic space landscape art. A tiny lone astronaut in a white flight suit stands seen from behind near the bottom on a precipitous crag on an alien world, looking up into an astonishing star filled sky. Above: a giant translucent indigo-purple ringed planet with bright lilac atmospheric glow, layered misty mountain ranges and a winding luminous river of violet stardust. Fine stars in deep blue-black night, photorealistic detailed terrain. Striking and majestic, rich contrasts, analogue fine grain and restrained soft bloom, minimal color palette of deep ink and pale lavender. This is full bleed artwork only. No text, no UI, no watermark, no borders.

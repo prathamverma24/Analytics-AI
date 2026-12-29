@@ -1,0 +1,12 @@
+services:
+  insightflow:
+    build: .
+    ports:
+      - '127.0.0.1:8765:8000'
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - workspace:/app/runtime
+volumes:
+  workspace: {}

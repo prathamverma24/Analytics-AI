@@ -1,0 +1,402 @@
+[
+  {
+    "question": "What is the total Revenue for Delhi?",
+    "expected": 11011496.3
+  },
+  {
+    "question": "What is the average Revenue for Delhi?",
+    "expected": 4171.0213258
+  },
+  {
+    "question": "What is the minimum Revenue for Delhi?",
+    "expected": 339.15
+  },
+  {
+    "question": "What is the maximum Revenue for Delhi?",
+    "expected": 28428.75
+  },
+  {
+    "question": "What is the total Revenue for Mumbai?",
+    "expected": 12413867.75
+  },
+  {
+    "question": "What is the average Revenue for Mumbai?",
+    "expected": 4135.1991173
+  },
+  {
+    "question": "What is the minimum Revenue for Mumbai?",
+    "expected": 339.15
+  },
+  {
+    "question": "What is the maximum Revenue for Mumbai?",
+    "expected": 223061.25
+  },
+  {
+    "question": "What is the total Revenue for Bengaluru?",
+    "expected": 9821769.35
+  },
+  {
+    "question": "What is the average Revenue for Bengaluru?",
+    "expected": 4075.4229668
+  },
+  {
+    "question": "What is the minimum Revenue for Bengaluru?",
+    "expected": 339.15
+  },
+  {
+    "question": "What is the maximum Revenue for Bengaluru?",
+    "expected": 13996.0
+  },
+  {
+    "question": "What is the total Revenue for Pune?",
+    "expected": 5465984.7
+  },
+  {
+    "question": "What is the average Revenue for Pune?",
+    "expected": 4060.9098811
+  },
+  {
+    "question": "What is the minimum Revenue for Pune?",
+    "expected": 339.15
+  },
+  {
+    "question": "What is the maximum Revenue for Pune?",
+    "expected": 13996.0
+  },
+  {
+    "question": "What is the total Revenue for Chennai?",
+    "expected": 4759438.2
+  },
+  {
+    "question": "What is the average Revenue for Chennai?",
+    "expected": 3989.4704107
+  },
+  {
+    "question": "What is the minimum Revenue for Chennai?",
+    "expected": 339.15
+  },
+  {
+    "question": "What is the maximum Revenue for Chennai?",
+    "expected": 87682.5
+  },
+  {
+    "question": "What is the total Cost for Delhi?",
+    "expected": 7375017.18
+  },
+  {
+    "question": "What is the average Cost for Delhi?",
+    "expected": 2793.5671136
+  },
+  {
+    "question": "What is the minimum Cost for Delhi?",
+    "expected": 247.38
+  },
+  {
+    "question": "What is the maximum Cost for Delhi?",
+    "expected": 18553.5
+  },
+  {
+    "question": "What is the total Cost for Mumbai?",
+    "expected": 8307629.24
+  },
+  {
+    "question": "What is the average Cost for Mumbai?",
+    "expected": 2767.3648368
+  },
+  {
+    "question": "What is the minimum Cost for Mumbai?",
+    "expected": 247.38
+  },
+  {
+    "question": "What is the maximum Cost for Mumbai?",
+    "expected": 162703.5
+  },
+  {
+    "question": "What is the total Cost for Bengaluru?",
+    "expected": 6574234.48
+  },
+  {
+    "question": "What is the average Cost for Bengaluru?",
+    "expected": 2727.8981245
+  },
+  {
+    "question": "What is the minimum Cost for Bengaluru?",
+    "expected": 247.38
+  },
+  {
+    "question": "What is the maximum Cost for Bengaluru?",
+    "expected": 8677.52
+  },
+  {
+    "question": "What is the total Cost for Pune?",
+    "expected": 3665893.22
+  },
+  {
+    "question": "What is the average Cost for Pune?",
+    "expected": 2723.5462259
+  },
+  {
+    "question": "What is the minimum Cost for Pune?",
+    "expected": 247.38
+  },
+  {
+    "question": "What is the maximum Cost for Pune?",
+    "expected": 8677.52
+  },
+  {
+    "question": "What is the total Cost for Chennai?",
+    "expected": 3188054.88
+  },
+  {
+    "question": "What is the average Cost for Chennai?",
+    "expected": 2672.3008215
+  },
+  {
+    "question": "What is the minimum Cost for Chennai?",
+    "expected": 247.38
+  },
+  {
+    "question": "What is the maximum Cost for Chennai?",
+    "expected": 60403.5
+  },
+  {
+    "question": "What is the total Profit for Delhi?",
+    "expected": 3636479.12
+  },
+  {
+    "question": "What is the average Profit for Delhi?",
+    "expected": 1377.4542121
+  },
+  {
+    "question": "What is the minimum Profit for Delhi?",
+    "expected": 91.77
+  },
+  {
+    "question": "What is the maximum Profit for Delhi?",
+    "expected": 9875.25
+  },
+  {
+    "question": "What is the total Profit for Mumbai?",
+    "expected": 4106238.51
+  },
+  {
+    "question": "What is the average Profit for Mumbai?",
+    "expected": 1367.8342805
+  },
+  {
+    "question": "What is the minimum Profit for Mumbai?",
+    "expected": 91.77
+  },
+  {
+    "question": "What is the maximum Profit for Mumbai?",
+    "expected": 60357.75
+  },
+  {
+    "question": "What is the total Profit for Bengaluru?",
+    "expected": 3247534.87
+  },
+  {
+    "question": "What is the average Profit for Bengaluru?",
+    "expected": 1347.5248423
+  },
+  {
+    "question": "What is the minimum Profit for Bengaluru?",
+    "expected": 91.77
+  },
+  {
+    "question": "What is the maximum Profit for Bengaluru?",
+    "expected": 5318.48
+  },
+  {
+    "question": "What is the total Profit for Pune?",
+    "expected": 1800091.48
+  },
+  {
+    "question": "What is the average Profit for Pune?",
+    "expected": 1337.3636553
+  },
+  {
+    "question": "What is the minimum Profit for Pune?",
+    "expected": 91.77
+  },
+  {
+    "question": "What is the maximum Profit for Pune?",
+    "expected": 5318.48
+  },
+  {
+    "question": "What is the total Profit for Chennai?",
+    "expected": 1571383.32
+  },
+  {
+    "question": "What is the average Profit for Chennai?",
+    "expected": 1317.1695893
+  },
+  {
+    "question": "What is the minimum Profit for Chennai?",
+    "expected": 91.77
+  },
+  {
+    "question": "What is the maximum Profit for Chennai?",
+    "expected": 27279.0
+  },
+  {
+    "question": "What is the total Quantity for Delhi?",
+    "expected": 6711.0
+  },
+  {
+    "question": "What is the average Quantity for Delhi?",
+    "expected": 2.5420455
+  },
+  {
+    "question": "What is the minimum Quantity for Delhi?",
+    "expected": 1.0
+  },
+  {
+    "question": "What is the maximum Quantity for Delhi?",
+    "expected": 75.0
+  },
+  {
+    "question": "What is the total Quantity for Mumbai?",
+    "expected": 7698.0
+  },
+  {
+    "question": "What is the average Quantity for Mumbai?",
+    "expected": 2.5642905
+  },
+  {
+    "question": "What is the minimum Quantity for Mumbai?",
+    "expected": 1.0
+  },
+  {
+    "question": "What is the maximum Quantity for Mumbai?",
+    "expected": 75.0
+  },
+  {
+    "question": "What is the total Quantity for Bengaluru?",
+    "expected": 6096.0
+  },
+  {
+    "question": "What is the average Quantity for Bengaluru?",
+    "expected": 2.5294606
+  },
+  {
+    "question": "What is the minimum Quantity for Bengaluru?",
+    "expected": 1.0
+  },
+  {
+    "question": "What is the maximum Quantity for Bengaluru?",
+    "expected": 4.0
+  },
+  {
+    "question": "What is the total Quantity for Pune?",
+    "expected": 3369.0
+  },
+  {
+    "question": "What is the average Quantity for Pune?",
+    "expected": 2.5029718
+  },
+  {
+    "question": "What is the minimum Quantity for Pune?",
+    "expected": 1.0
+  },
+  {
+    "question": "What is the maximum Quantity for Pune?",
+    "expected": 4.0
+  },
+  {
+    "question": "What is the total Quantity for Chennai?",
+    "expected": 2976.0
+  },
+  {
+    "question": "What is the average Quantity for Chennai?",
+    "expected": 2.4945516
+  },
+  {
+    "question": "What is the minimum Quantity for Chennai?",
+    "expected": 1.0
+  },
+  {
+    "question": "What is the maximum Quantity for Chennai?",
+    "expected": 75.0
+  },
+  {
+    "question": "What is the total Unit Price for Delhi?",
+    "expected": 4709060.0
+  },
+  {
+    "question": "What is the average Unit Price for Delhi?",
+    "expected": 1783.7348485
+  },
+  {
+    "question": "What is the minimum Unit Price for Delhi?",
+    "expected": 399.0
+  },
+  {
+    "question": "What is the maximum Unit Price for Delhi?",
+    "expected": 3499.0
+  },
+  {
+    "question": "What is the total Unit Price for Mumbai?",
+    "expected": 5286998.0
+  },
+  {
+    "question": "What is the average Unit Price for Mumbai?",
+    "expected": 1761.158561
+  },
+  {
+    "question": "What is the minimum Unit Price for Mumbai?",
+    "expected": 399.0
+  },
+  {
+    "question": "What is the maximum Unit Price for Mumbai?",
+    "expected": 3499.0
+  },
+  {
+    "question": "What is the total Unit Price for Bengaluru?",
+    "expected": 4201390.0
+  },
+  {
+    "question": "What is the average Unit Price for Bengaluru?",
+    "expected": 1743.3153527
+  },
+  {
+    "question": "What is the minimum Unit Price for Bengaluru?",
+    "expected": 399.0
+  },
+  {
+    "question": "What is the maximum Unit Price for Bengaluru?",
+    "expected": 3499.0
+  },
+  {
+    "question": "What is the total Unit Price for Pune?",
+    "expected": 2369854.0
+  },
+  {
+    "question": "What is the average Unit Price for Pune?",
+    "expected": 1760.6641902
+  },
+  {
+    "question": "What is the minimum Unit Price for Pune?",
+    "expected": 399.0
+  },
+  {
+    "question": "What is the maximum Unit Price for Pune?",
+    "expected": 3499.0
+  },
+  {
+    "question": "What is the total Unit Price for Chennai?",
+    "expected": 2088307.0
+  },
+  {
+    "question": "What is the average Unit Price for Chennai?",
+    "expected": 1750.4668902
+  },
+  {
+    "question": "What is the minimum Unit Price for Chennai?",
+    "expected": 399.0
+  },
+  {
+    "question": "What is the maximum Unit Price for Chennai?",
+    "expected": 3499.0
+  }
+]
